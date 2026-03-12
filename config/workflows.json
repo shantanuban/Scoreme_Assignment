@@ -1,0 +1,20 @@
+{
+  "loan_approval": {
+    "rules": [
+      {
+        "name": "salary_check",
+        "field": "salary",
+        "operator": ">",
+        "value": 50000
+      },
+      {
+        "name": "credit_score_check",
+        "field": "credit_score",
+        "operator": ">",
+        "value": 700
+      }
+    ],
+    "success_state": "approved",
+    "failure_state": "rejected"
+  }
+}
